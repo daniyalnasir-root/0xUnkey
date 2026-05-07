@@ -1,0 +1,11 @@
+# python3 unkey.py --url 'https://example.com' --no-color
+
+0xunkey probing https://example.com
+  23 unkeyed-header variants - 4 workers - 10.0s timeout
+
+  baseline 200 - cache hint HIT
+
+no reflections across the 23 probes - target either rewrites or strips these headers
+
+23 probes done  -  0 persistent  0 key-bound  23 no reflection  0 errors
+elapsed 2.5s

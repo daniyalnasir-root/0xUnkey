@@ -1,0 +1,109 @@
+# python3 unkey.py --url 'https://httpbin.org/anything' --no-color
+
+0xunkey probing https://httpbin.org/anything
+  23 unkeyed-header variants - 4 workers - 10.0s timeout
+
+X-Forwarded-Host
+  Sent the marker hostname unkeycanaryy1sbbdfc.example.invalid and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-Host, so the poisoning did not stick. Reflection observed but key-bound.
+  context  fd169f-0b271d0a48ce7bf6060563d3", "X-Forwarded-Host": "unkeycanaryy1sbbdfc.example.invalid" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=y1sbbdfc' -H 'X-Forwarded-Host: unkeycanaryy1sbbdfc.example.invalid'
+
+X-Host
+  Sent the marker hostname unkeycanarytv5ce44j.example.invalid and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Host, so the poisoning did not stick. Reflection observed but key-bound.
+  context  "Root=1-69fd16a0-33663fc41121a4d91c7abe0b", "X-Host": "unkeycanarytv5ce44j.example.invalid" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=tv5ce44j' -H 'X-Host: unkeycanarytv5ce44j.example.invalid'
+
+X-Forwarded-Server
+  Sent the marker hostname unkeycanary9f2oe2hw.example.invalid and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-Server, so the poisoning did not stick. Reflection observed but key-bound.
+  context  16a0-616a76633ee6b3d4441a80c5", "X-Forwarded-Server": "unkeycanary9f2oe2hw.example.invalid" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=9f2oe2hw' -H 'X-Forwarded-Server: unkeycanary9f2oe2hw.example.invalid'
+
+X-HTTP-Host-Override
+  Sent the marker hostname unkeycanaryoi1mcrzl.example.invalid and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-HTTP-Host-Override, so the poisoning did not stick. Reflection observed but key-bound.
+  context  a0-3d8757af3705dc752cae709e", "X-Http-Host-Override": "unkeycanaryoi1mcrzl.example.invalid" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=oi1mcrzl' -H 'X-HTTP-Host-Override: unkeycanaryoi1mcrzl.example.invalid'
+
+X-Forwarded-Hostname
+  Sent the marker hostname unkeycanarybjxu7skd.example.invalid and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-Hostname, so the poisoning did not stick. Reflection observed but key-bound.
+  context  a0-17db9da34e620f7567283d69", "X-Forwarded-Hostname": "unkeycanarybjxu7skd.example.invalid" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=bjxu7skd' -H 'X-Forwarded-Hostname: unkeycanarybjxu7skd.example.invalid'
+
+Forwarded
+  Sent the marker Forwarded directive host=unkeycanaryf4zxn0fi.example.invalid and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included Forwarded, so the poisoning did not stick. Reflection observed but key-bound.
+  context  ept-Encoding": "gzip, deflate, br", "Forwarded": "host=unkeycanaryf4zxn0fi.example.invalid", "Host": "httpbin.org", "User-Agent": "0xunkey/0
+  emit     curl -i 'https://httpbin.org/anything?_cb=f4zxn0fi' -H 'Forwarded: host=unkeycanaryf4zxn0fi.example.invalid'
+
+X-Original-URL
+  Sent the marker path /unkeycanaryflokycku/ and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Original-URL, so the poisoning did not stick. Reflection observed but key-bound.
+  context  9fd16a0-595c8dad718cf3917c01207c", "X-Original-Url": "/unkeycanaryflokycku/" }, "json": null, "method": "GET", "origin": "1
+  emit     curl -i 'https://httpbin.org/anything?_cb=flokycku' -H 'X-Original-URL: /unkeycanaryflokycku/'
+
+X-Rewrite-URL
+  Sent the marker path /unkeycanaryyzge1oyk/ and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Rewrite-URL, so the poisoning did not stick. Reflection observed but key-bound.
+  context  69fd16a0-35ac17e44775d33226534248", "X-Rewrite-Url": "/unkeycanaryyzge1oyk/" }, "json": null, "method": "GET", "origin": "1
+  emit     curl -i 'https://httpbin.org/anything?_cb=yzge1oyk' -H 'X-Rewrite-URL: /unkeycanaryyzge1oyk/'
+
+X-Forwarded-Prefix
+  Sent the marker path /unkeycanaryqkncezv4/ and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-Prefix, so the poisoning did not stick. Reflection observed but key-bound.
+  context  6a0-0aa853455076c01d5132646c", "X-Forwarded-Prefix": "/unkeycanaryqkncezv4/" }, "json": null, "method": "GET", "origin": "1
+  emit     curl -i 'https://httpbin.org/anything?_cb=qkncezv4' -H 'X-Forwarded-Prefix: /unkeycanaryqkncezv4/'
+
+X-Forwarded-Path
+  Sent the marker path /unkeycanary3oawu828/ and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-Path, so the poisoning did not stick. Reflection observed but key-bound.
+  context  d16a0-1f9e3c4615f4f0e600b4d691", "X-Forwarded-Path": "/unkeycanary3oawu828/" }, "json": null, "method": "GET", "origin": "1
+  emit     curl -i 'https://httpbin.org/anything?_cb=3oawu828' -H 'X-Forwarded-Path: /unkeycanary3oawu828/'
+
+X-Forwarded-URI
+  Sent the marker path /unkeycanaryc4qln4m7/ and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-URI, so the poisoning did not stick. Reflection observed but key-bound.
+  context  fd16a0-2055dab630a8c59b37b92897", "X-Forwarded-Uri": "/unkeycanaryc4qln4m7/" }, "json": null, "method": "GET", "origin": "1
+  emit     curl -i 'https://httpbin.org/anything?_cb=c4qln4m7' -H 'X-Forwarded-URI: /unkeycanaryc4qln4m7/'
+
+X-Forwarded-Scheme
+  Sent the marker scheme token https-unkeycanary738lhwns and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-Scheme, so the poisoning did not stick. Reflection observed but key-bound.
+  context  4673e280f8fe2cc4d3243fe", "X-Forwarded-Scheme": "https-unkeycanary738lhwns" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=738lhwns' -H 'X-Forwarded-Scheme: https-unkeycanary738lhwns'
+
+X-Forwarded-For
+  Sent the marker address 203.0.113.222 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Forwarded-For, so the poisoning did not stick. Reflection observed but key-bound.
+  context  5d" }, "json": null, "method": "GET", "origin": "203.0.113.222, 161.97.134.173", "url": "https://httpbin.org/anything?_
+  emit     curl -i 'https://httpbin.org/anything?_cb=1getv5us' -H 'X-Forwarded-For: 203.0.113.222'
+
+X-Client-IP
+  Sent the marker address 203.0.113.243 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Client-IP, so the poisoning did not stick. Reflection observed but key-bound.
+  context  =1-69fd16a0-0a70c3a04d0f265f4cd1c385", "X-Client-Ip": "203.0.113.243" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=fmupb2kb' -H 'X-Client-IP: 203.0.113.243'
+
+X-Remote-IP
+  Sent the marker address 203.0.113.51 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Remote-IP, so the poisoning did not stick. Reflection observed but key-bound.
+  context  =1-69fd16a0-260c438f37d69772690be9af", "X-Remote-Ip": "203.0.113.51" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=2pvxv7lx' -H 'X-Remote-IP: 203.0.113.51'
+
+True-Client-IP
+  Sent the marker address 203.0.113.197 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included True-Client-IP, so the poisoning did not stick. Reflection observed but key-bound.
+  context  e, br", "Host": "httpbin.org", "True-Client-Ip": "203.0.113.197", "User-Agent": "0xunkey/0.1.0", "X-Amzn-Trace-Id
+  emit     curl -i 'https://httpbin.org/anything?_cb=inuaa29r' -H 'True-Client-IP: 203.0.113.197'
+
+CF-Connecting-IP
+  Sent the marker address 203.0.113.218 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included CF-Connecting-IP, so the poisoning did not stick. Reflection observed but key-bound.
+  context  t-Encoding": "gzip, deflate, br", "Cf-Connecting-Ip": "203.0.113.218", "Host": "httpbin.org", "User-Agent": "0xunkey/0
+  emit     curl -i 'https://httpbin.org/anything?_cb=pu7fswd0' -H 'CF-Connecting-IP: 203.0.113.218'
+
+X-Originating-IP
+  Sent the marker address 203.0.113.205 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Originating-IP, so the poisoning did not stick. Reflection observed but key-bound.
+  context  fd16a1-56a91fcb66a139154cb1b790", "X-Originating-Ip": "203.0.113.205" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=ht93ldsh' -H 'X-Originating-IP: 203.0.113.205'
+
+X-Cluster-Client-IP
+  Sent the marker address 203.0.113.60 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Cluster-Client-IP, so the poisoning did not stick. Reflection observed but key-bound.
+  context  6a1-72a02f696c273077373b2d37", "X-Cluster-Client-Ip": "203.0.113.60" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=agnwxi2j' -H 'X-Cluster-Client-IP: 203.0.113.60'
+
+X-Custom-IP-Authorization
+  Sent the marker address 203.0.113.155 and the response echoed it in the response body. On a follow-up fetch with no probe header, the cache key included X-Custom-IP-Authorization, so the poisoning did not stick. Reflection observed but key-bound.
+  context  cef87d3f152843097105ec", "X-Custom-Ip-Authorization": "203.0.113.155" }, "json": null, "method": "GET", "origin": "16
+  emit     curl -i 'https://httpbin.org/anything?_cb=n3sw72al' -H 'X-Custom-IP-Authorization: 203.0.113.155'
+
+quiet  3 probes returned no reflection: X-Forwarded-Proto, X-Forwarded-Ssl, X-Real-IP
+
+23 probes done  -  0 persistent  20 key-bound  3 no reflection  0 errors
+elapsed 1.7s
